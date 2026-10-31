@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Suraj Shukla
 
-<!--
-**surajshukla22051-prog/surajshukla22051-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | JavaScript Developer
 
-Here are some ideas to get you started:
+I build practical web apps and learn by turning ideas into working projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [LT-Lifetracker](https://github.com/surajshukla22051-prog/LT-lifetracker)
+A simple, modern dashboard for managing habits, goals, routines, and personal progress.
+
+## What I'm focused on
+
+- Building useful web experiences with JavaScript
+- Strengthening my software engineering fundamentals through hands-on projects
+- Improving the quality and usability of the things I build
