@@ -6,7 +6,7 @@ I build practical web apps and learn by turning ideas into working projects.
 
 ## Featured project
 
-### [LT-Lifetracker](https://github.com/surajshukla22051-prog/LT-lifetracker)
+### [LT-Lifetracker](https://lifetrack.surajshukla22051.workers.dev/)
 A simple, modern dashboard for managing habits, goals, routines, and personal progress.
 
 ## What I'm focused on
